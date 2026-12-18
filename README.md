@@ -2,6 +2,17 @@
 
 This project performs **Exploratory Data Analysis (EDA)** on the popular **Wine Quality Dataset** to understand the relationships between chemical properties of wine and its quality rating.
 
+## Project retrospective
+
+**Problem.** Raw chemical measurements do not show which attributes relate to quality ratings.
+
+**Engineering decision & trade-off.** Explore feature distributions and pairwise correlations before selecting predictors.
+
+**What changed / evidence.** EDA documents alcohol's positive and volatile acidity's negative association with ratings. No prediction benchmark.
+
+**What I would do differently today.** Check variant grouping, confounders and uncertainty; evaluate a held-out baseline before causal or predictive claims.
+
+
 ## 📂 Dataset
 
 The dataset used in this project is from the UCI Machine Learning Repository and includes physicochemical properties of red or white variants of the Portuguese "Vinho Verde" wine.
